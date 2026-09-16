@@ -1,1 +1,1 @@
-Welcome to the VIS-NIR_Spec_Spring26 wiki!
+[Pages](https://ryan-majstorovic.github.io/VIS-NIR_Spec_Spring26/)
